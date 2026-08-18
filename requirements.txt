@@ -1,0 +1,4 @@
+# The notebooks themselves use only the Python standard library.
+# Jupyter is required only to open and run them.
+notebook>=6.5
+ipykernel>=6.0
