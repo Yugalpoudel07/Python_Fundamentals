@@ -33,3 +33,6 @@ desktop.ini
 build/
 dist/
 *.egg-info/
+
+# local scratch
+_to_delete/
