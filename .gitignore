@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Resources folder provided by the institute, which contains shared private resources for study and others
 resources
 
 # Jupyter

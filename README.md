@@ -1,11 +1,11 @@
 # Python Fundamentals
 
-**Fourteen Jupyter notebooks that work out the Python basics from first principles — with
+**Eighteen Jupyter notebooks that work out the Python basics from first principles — with
 experiments, observations, and the mistakes explained rather than hidden.**
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
-[![Notebooks](https://img.shields.io/badge/notebooks-14-success)]()
+[![Notebooks](https://img.shields.io/badge/notebooks-18-success)]()
 [![Outputs](https://img.shields.io/badge/outputs-pre--run-brightgreen)]()
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -52,6 +52,10 @@ can only concatenate str (not "int") to str` looks like rather than just being t
 | 11 | Operator Precedence | [📓](notebooks/11_Operator_Precedence.ipynb) | [📄](notes/11_Operator_Precedence.md) | Why is `-2 ** 2` equal to `-4`? |
 | 12 | Lists | [📓](notebooks/12_Lists.ipynb) | [📄](notes/12_Lists.md) | Why does `[[0]*3]*3` change every row at once? |
 | 13 | Random Module | [📓](notebooks/13_Random_Module.ipynb) | [📄](notes/13_Random_Module.md) | If it's random, why does the same seed give the same numbers? |
+| 14 | OOPs | [📓](notebooks/14_OOPs.ipynb) | [📄](notes/14_OOPs.md) | Why does a second method definition overwrite the first instead of overloading it? |
+| 15 | Encapsulation | [📓](notebooks/15_Encapsulation.ipynb) | [📄](notes/15_Encapsulation.md) | Can private variables really be accessed from outside a class in Python? |
+| 16 | File Handling | [📓](notebooks/16_File_Handling.ipynb) | [📄](notes/16_File_Handling.md) | Why did opening a file with `"w"` delete everything before writing anything? |
+| 17 | Exception Handling | [📓](notebooks/17_Exception_Handling.ipynb) | [📄](notes/17_Exception_Handling.md) | When should code go in the `else` block instead of inside the `try` block? |
 
 📓 runnable notebook · 📄 condensed written notes
 
@@ -87,6 +91,14 @@ than a boolean — which is what makes `name or "Guest"` idiomatic. *(notebook 1
 **`repr()` is the debugging tool for invisible characters.** Every baffling `"yes" != "yes"`
 comparison turns out to be a trailing `\n`, and `print()` will never show it to you. *(notebook 08)*
 
+**Python does not overload methods by signature — the last definition wins.** Unlike Java or C++, defining `def add(self, a, b)` and then `def add(self, a, b, c)` in the same class simply replaces the function object in the class namespace. In Python, flexible signatures are handled with default arguments or `*args`. *(notebook 14)*
+
+**Private in Python is an advisory convention, not an impenetrable wall.** Double leading underscores (`__balance`) trigger name mangling (`_Account__balance`) primarily to avoid accidental clashes during inheritance, but the value is still readable via the mangled name. `@property` gives clean getter and setter encapsulation with natural attribute syntax. *(notebook 15)*
+
+**`"w"` mode truncates before you write a single character.** The instant a file is opened with `"w"`, its content is wiped clean. If you need to append without erasing, `"a"` is mandatory. Furthermore, using `with open(...)` guarantees closure even if an exception interrupts midway. *(notebook 16)*
+
+**The `else` clause in `try`/`except` keeps non-risky code out of the danger zone.** Only code likely to fail belongs inside `try`; dependent follow-up code belongs in `else` so unrelated bugs aren't accidentally masked by your exception handlers. *(notebook 17)*
+
 ---
 
 ## Running these yourself
@@ -115,11 +127,11 @@ the difference between running and importing a module. They're listed in `.gitig
 
 ```
 Python_Fundamentals/
-├── notebooks/          14 Jupyter notebooks, outputs included
+├── notebooks/          18 Jupyter notebooks, outputs included
 │   ├── 00_Python_Main_Function.ipynb
 │   ├── 01_Variables.ipynb
 │   └── ...
-├── notes/              14 condensed Markdown revision notes
+├── notes/              18 condensed Markdown revision notes
 │   ├── 00_Python_Main_Function.md
 │   └── ...
 ├── requirements.txt
