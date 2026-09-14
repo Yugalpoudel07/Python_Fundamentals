@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+resources
+
 # Jupyter
 .ipynb_checkpoints/
 */.ipynb_checkpoints/*
