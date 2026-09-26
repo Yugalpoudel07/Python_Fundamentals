@@ -61,6 +61,23 @@ can only concatenate str (not "int") to str` looks like rather than just being t
 
 ---
 
+## Bonus: Regular Expressions (Coursera)
+
+| Notebook | What it covers |
+|---|---|
+| [`Coursera_Intro_to_Data_Science/Regular_Expressions.ipynb`](Coursera_Intro_to_Data_Science/Regular_Expressions.ipynb) | Python's `re` module — `search`, `split`, `findall`, `finditer`; patterns and character classes; quantifiers; groups and named groups; look-ahead assertions; verbose mode; worked examples that pull data out of a Wikipedia article and extract hashtags from New York Times health tweets |
+
+This is the regex lecture from **Course 1** (*Introduction to Data Science in Python*) of the
+University of Michigan's *Applied Data Science with Python* specialization on Coursera. It sits in its
+own folder because it's a course lecture notebook, not one of the 18 experiment-style notebooks above,
+and it has no matching `notes/` file.
+
+> The lecture reads `datasets/ferpa.txt`, `datasets/buddhist.txt` and `datasets/nytimeshealth.txt`
+> from the Coursera environment. Those text files aren't redistributed here, but the notebook is saved
+> with its outputs so it can be read on GitHub as it is.
+
+---
+
 ## Some things I worked out along the way
 
 A few findings from the experiments that changed how I write Python:
@@ -134,6 +151,12 @@ Python_Fundamentals/
 ├── notes/              18 condensed Markdown revision notes
 │   ├── 00_Python_Main_Function.md
 │   └── ...
+├── Coursera_Intro_to_Data_Science/
+│   └── Regular_Expressions.ipynb   bonus: regex lecture notebook
+├── handwritten notes/  handwritten PDF notes
+│   ├── Python_Fundamentals.pdf
+│   ├── Python-OOPS_concept.pdf
+│   └── Encapsulation and Data Hiding in python OOP.pdf
 ├── requirements.txt
 ├── LICENSE
 └── README.md
@@ -141,6 +164,8 @@ Python_Fundamentals/
 
 The `notes/` files are the quick-reference version: definitions, syntax tables, rules and mistake
 tables without the experiments. Useful for revision once the notebook has been worked through.
+The `handwritten notes/` PDFs are my own hand-written summaries of the fundamentals, OOP concepts,
+and encapsulation / data hiding.
 
 ---
 
@@ -156,6 +181,19 @@ didn't expect, that's recorded as an observation rather than smoothed over.
 
 Additional references consulted: the [Python Standard
 Library](https://docs.python.org/3/library/) documentation and [PEP 8](https://peps.python.org/pep-0008/).
+
+---
+
+## Related repositories
+
+Part of my data-science learning series:
+
+| Repository | Focus |
+|---|---|
+| **Python_Fundamentals** | *(this repo)* |
+| [Numpy_For_Data_Science](https://github.com/Yugalpoudel07/Numpy_For_Data_Science) | NumPy arrays, ufuncs, broadcasting, fancy indexing |
+| [Pandas_For_Data_Science](https://github.com/Yugalpoudel07/Pandas_For_Data_Science) | pandas from `Series` to real-world data cleaning |
+| [Matplotlib_and_Seaborn_For_Data_Science](https://github.com/Yugalpoudel07/Matplotlib_and_Seaborn_For_Data_Science) | Data visualization with Matplotlib and Seaborn |
 
 ---
 
